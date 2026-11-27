@@ -3,8 +3,9 @@
 I build practical AI tools, automation, and full-stack products. Most of my work
 connects **Python, Django, or Laravel backends** to **modern React interfaces**,
 local models, and real operational workflows. Recent projects include a desktop
-speech assistant, job-search automation, a marble ERP, a geoscience platform,
-responsible computer-vision research, and business websites.
+speech assistant, enterprise device management, Android and Wear OS compatibility
+research, job-search automation, a marble ERP, responsible computer vision, and
+business websites.
 
 [Explore my repositories](https://github.com/awanafnan17?tab=repositories) · [BarqCargo demo](https://awanafnan17.github.io/BarqCargo/) · [Buildora demo](https://awanafnan17.github.io/Uraib-Dost/) · [HAC Studios live](https://www.thehacstudios.com/)
 
@@ -14,6 +15,8 @@ responsible computer-vision research, and business websites.
 |---|---|---|
 | **[OpenCluely](https://github.com/awanafnan17/OpenCluely)** | Desktop conversation assistant with Markdown briefs, live speech transcription, and streamed answers. The docs cover macOS, Windows, hardware, and measured latency. **In development.** | Electron · JavaScript · Python · Whisper · Ollama |
 | **[MT5 Balance Sync](https://github.com/awanafnan17/MT5-Balance-Sync)** | Read-only Android telemetry that turns MT5's native UI hierarchy into validated account and position records without OCR or an AccessibilityService. The sanitized public release passes 108 fixture and state-machine tests. | Java · Android · Shizuku · XML · Google Sheets API |
+| **[Saheb SecureLock Command](https://github.com/awanafnan17/saheb-lancer)** | Enterprise mobility platform combining a web administration console, policy API, and Android device-policy client for authorized managed devices. **In development; physical-device and production deployment validation remain pending.** | React · Node.js · Express · MongoDB · Kotlin · Android Enterprise |
+| **[FMKs](https://github.com/awanafnan17/FMKs)** | Documentation-led reverse-engineering and compatibility study that adapts a phone-scale Android interface for a round Wear OS target. It records the verified v38 map prototype and the unresolved v39 runtime blocker without publishing proprietary APKs or signing keys. | Android · Wear OS · Smali · APKTool · Kotlin/Java resources |
 | **[huntflow](https://github.com/awanafnan17/huntflow)** | Reviewed LinkedIn messages, outreach tracking, candidate documents, and supported Easy Apply workflows. **Still in development.** | Django · Playwright · PostgreSQL · PydanticAI · Ollama |
 | **[Oggy Marble ERP](https://github.com/awanafnan17/Oggy-Marble-ERP)** | Marble ERP that ties batch inventory and factory production to double-entry accounting, purchasing, sales, quality, dispatch, and reporting. **Sanitized source-available release.** | Laravel 12 · PHP · React 19 · TypeScript · Inertia · SQL |
 | **[GeoVision Research Group](https://github.com/awanafnan17/GeoVisionResearchGroup)** | Geoscience platform with a public site, GeoSentry mineral-target screening, courses, and separate administration, expert, student, and operations portals. **Development source release.** | Next.js 16 · React 19 · TypeScript · PostgreSQL · Prisma · Three.js |
@@ -26,6 +29,7 @@ responsible computer-vision research, and business websites.
 
 - **AI applications:** local model integration, speech transcription, structured generation and evidence-based document workflows.
 - **Automation systems:** browser-driven tasks, persistent queues, review gates, state tracking and outcome verification.
+- **Android engineering:** device-policy systems, package analysis, UI-hierarchy telemetry and constrained-display compatibility work.
 - **Full-stack products:** Django and Laravel applications, operational dashboards, business websites and usable frontends.
 - **Data-rich operations:** inventory, accounting, role-based portals, structured screening and auditable workflows.
 - **Applied experiments:** responsible computer vision, machine learning, scientific optimization, geospatial work and interactive AR.
